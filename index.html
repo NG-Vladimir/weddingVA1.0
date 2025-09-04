@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Parisienne&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Первый блок -->
+  <section class="cover">
+    <div class="cover__image-container">
+      <img src="4.png" alt="Ivan и Anna" class="cover__image">
+      <div class="cover__overlay">
+        <div class="cover__save-date">SAVE THE DATE</div>
+        <div class="cover__wedding-date">18.10.2025</div>
+        <div class="cover__names">
+          <span class="cover__name">Ivan</span>
+          <span class="cover__symbol">&</span>
+          <span class="cover__name">Anna</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Приглашение -->
+  <section class="invite-block">
+    <div class="invite-text">
+      <div class="invite-title">Invitation</div>
+      <div class="invite-heading">ДОРОГИЕ РОДНЫЕ И БЛИЗКИЕ!</div>
+      <div class="invite-desc">
+        Приглашаем вас разделить радость особенного для нас события<br>
+        и стать частью начала нашей семейной истории!
+      </div>
+      <div class="invite-divider"></div>
+    </div>
+    <div class="invite__image-container">
+      <img src="3.jpg" alt="Приглашение" class="invite__image">
+      <div class="invite__overlay">
+        <div class="invite-verse-float">
+          ...но любовь из них больше.<br>
+          <span class="invite-verse-ref">1 Кор. 13:13</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Локация -->
+  <section class="location-block">
+    <div class="location-title">Location</div>
+    <div class="location-address">
+      Minsk, Leshchinsky Street, 8k4
+    </div>
+    <a class="location-map-btn" href="https://yandex.ru/maps/?ll=27.453216%2C53.911556&z=16&pt=27.453216,53.911556" target="_blank">
+      ПОСМОТРЕТЬ НА КАРТЕ
+    </a>
+  </section>
+
+  <!-- План свадьбы -->
+  <section class="timing-block" id="timing">
+    <div class="timing-title">Timing</div>
+    <div class="timing-list">
+      <div class="timing-item">
+        <div class="timing-time">11:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">СОЧЕТАНИЕ</div>
+          <div class="timing-desc">Молитва с благословением</div>
+        </div>
+      </div>
+      <div class="timing-item">
+        <div class="timing-time">12:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">ПЕРЕРЫВ</div>
+          <div class="timing-desc">Время для поздравлений и пожеланий</div>
+        </div>
+      </div>
+      <div class="timing-item">
+        <div class="timing-time">14:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">ПИР 1 ЧАСТЬ</div>
+          <div class="timing-desc">Разделим вместе наш первый семейный обед</div>
+        </div>
+      </div>
+      <div class="timing-item">
+        <div class="timing-time">16:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">ПЕРЕРЫВ</div>
+          <div class="timing-desc">Время для совместных фотографий</div>
+        </div>
+      </div>
+      <div class="timing-item">
+        <div class="timing-time">17:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">ПИР 2 ЧАСТЬ</div>
+          <div class="timing-desc">Чай, кофе, сладкое</div>
+        </div>
+      </div>
+      <div class="timing-item">
+        <div class="timing-time">18:00</div>
+        <div class="timing-content">
+          <div class="timing-heading">КОНЕЦ</div>
+          <div class="timing-desc">Прощание с родителями и молодежью,<br>Заключительная молитва</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Фотосетка 2x2 -->
+  <section class="photo-grid">
+    <div class="photo-grid-row">
+      <div class="photo-grid-item"><img src="11.jpg" alt="Пара у здания"></div>
+      <div class="photo-grid-item"><img src="22.jpg" alt="Руки"></div>
+    </div>
+    <div class="photo-grid-row">
+      <div class="photo-grid-item"><img src="33.jpg" alt="Пара с букетом"></div>
+      <div class="photo-grid-item"><img src="44.jpg" alt="Прогулка у здания"></div>
+    </div>
+  </section>
+
+  <!-- Registration Form - Красивая форма, отправляющая в Google Forms -->
+  <section class="registration-block">
+    <div class="registration-icon">
+      <svg width="48" height="38" viewBox="0 0 48 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="2" y="4" width="44" height="30" rx="4" stroke="#6c5647" stroke-width="2" fill="none"/>
+        <path d="M4 6l20 17a2 2 0 0 0 2.5 0l18-17" stroke="#6c5647" stroke-width="2" fill="none"/>
+      </svg>
+    </div>
+    <div class="registration-title">Registration</div>
+    <div class="registration-desc">
+      Подтвердите, пожалуйста, своё<br>
+      присутствие до 30 апреля
+    </div>
+    <form class="registration-form" id="customRegForm" autocomplete="off">
+      <input type="text" name="name" id="regName" placeholder="Имя, фамилия" required>
+      <input type="number" min="1" name="guests" id="regGuests" placeholder="Количество людей" required>
+      <div class="registration-checkboxes">
+        <label>
+          <input type="radio" name="attend" value="Я смогу прийти" required>
+          Я смогу прийти
+        </label>
+        <label>
+          <input type="radio" name="attend" value="Я не смогу прийти">
+          Я не смогу прийти
+        </label>
+      </div>
+      <button type="submit" id="regSubmit">ОТПРАВИТЬ</button>
+    </form>
+    <div id="regMessage" class="reg-message" style="display:none;"></div>
+  </section>
+
+  <!-- Координатор -->
+  <section class="coordinator-block">
+    <div class="coordinator-title">КООРДИНАТОР</div>
+    <div class="coordinator-desc">
+      Если вы подготовили для нас творческое поздравление,<br>
+      пожалуйста, свяжитесь с нашим координатором Дашей
+    </div>
+    <a class="coordinator-btn" href="https://t.me/darya_buldakova" target="_blank">
+      Написать Даше
+    </a>
+  </section>
+
+  <script src="timing-animate.js"></script>
+  <script src="reg-form.js"></script>
+</body>
+</html>
